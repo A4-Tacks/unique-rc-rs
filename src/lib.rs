@@ -89,6 +89,7 @@ macro_rules! impl_downcast {
             where T: Any,
             {
                 if self.is::<T>() {
+                    #[allow(unused_parens)]
                     let raw: *mut (dyn Any $(+ $auto)*) = Self::into_raw(self);
                     Ok(unsafe { $UniqRc::from_raw_unchecked(raw.cast()) })
                 } else {
