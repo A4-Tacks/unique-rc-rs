@@ -1,9 +1,10 @@
 [package]
 name = "unique-rc"
-version = "0.2.4"
+version = "0.2.5"
 edition = "2021"
 license = "MIT"
 authors = ["A4-Tacks <wdsjxhno1001@163.com>"]
+rust-version = "1.81"
 
 description = "Unique owner Rc, like Box, can Send and DerefMut"
 keywords = ["rc", "arc", "unique", "box", "send"]

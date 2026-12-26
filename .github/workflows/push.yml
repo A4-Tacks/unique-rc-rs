@@ -14,3 +14,4 @@ jobs:
     with:
       features_comb: std,serde
       miri: true
+      msrv: true
