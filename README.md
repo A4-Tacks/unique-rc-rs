@@ -31,3 +31,8 @@ assert_eq!(*unique_rc, 4);
 
 # Safety
 - miri test passed
+
+# Similar Crates
+- [triomphe] : `Arc` but without `Weak`, contains `ThinArc` `UniqueArc` etc
+
+[triomphe]: https://crates.io/crates/triomphe
